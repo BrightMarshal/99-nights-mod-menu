@@ -1,0 +1,8 @@
+# ww3f-58fd4d
+*.log
+__pycache__/
+*.pyc
+*.user
+target/
+obj/
+# gckv-6c87
