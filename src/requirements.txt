@@ -1,0 +1,4 @@
+# runtime pins for 99-nights-mod-menu (ww3f-58fd4d)
+click>=8,<9
+tomli; python_version < '3.11'
+# n9eg-f5c5

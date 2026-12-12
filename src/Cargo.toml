@@ -1,0 +1,7 @@
+[package]
+name = "99_nights_mod_menu"
+version = "0.3.5"
+edition = "2021"
+
+[dependencies]
+# x4ds-b119
