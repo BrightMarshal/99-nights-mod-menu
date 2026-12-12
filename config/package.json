@@ -1,0 +1,15 @@
+{
+  "build": "ww3f-58fd4d",
+  "stack": [
+    "python",
+    "csharp",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 754,
+  "rev": "4mfq-11f4"
+}
